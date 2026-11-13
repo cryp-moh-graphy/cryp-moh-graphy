@@ -14,7 +14,7 @@
 
 <h3 align="center">Key Technical Contributions for onCamp (Full-Stack Application; 4-Person Team)</h3>
 
-> **All backend architecture, pipeline optimizations, and project roadmaps below were authored and shipped by Mohammed Uddin under the collaboration account [@mcodes450](https://github.com/mcodes450).**
+> **All backend architecture, pipeline optimizations, and project roadmaps below were authored and shipped by Mohammed Uddin under the collaboration account [@mcodes450](https://github.com/mohammed-builds256).**
 
 - **[Commit `46ebf6a`](https://github.com/Sudiptto/onCamp/commit/46ebf6a):** Designed core SQLAlchemy relational models (`College`, `Club`, `ClubActivity`) and engineered an atomic, CLI-driven ETL synchronization script (`backend/sync_clubs.py`) with strict input sanitization and defensive record validation.
 - **[PR #3](https://github.com/Sudiptto/onCamp/pull/3) & [PR #5](https://github.com/Sudiptto/onCamp/pull/5):** Normalized database schemas to persist immutable numeric `instagram_user_id` identifiers, eliminated multi-table join overhead via direct foreign-key relationships, and isolated local development database artifacts from Git.
@@ -26,8 +26,8 @@
 - **[PR #14](https://github.com/Sudiptto/onCamp/pull/14):** Implemented full-stack passwordless Google OAuth sign-in (`verify_oauth2_token`), `HttpOnly`/`SameSite` session cookies, constant-time CSRF validation, and server-side access boundaries (`ANON_EVENT_DAYS = 7`) across 24 files.
 - **[PR #17](https://github.com/Sudiptto/onCamp/pull/17):** Shipped one-click Google Calendar deep links and RFC 5545-compliant `.ics` file exports (`calendar.js`) with `CRLF` line endings, text escaping, 75-octet line folding, and 8 Node unit tests.
 - **[PR #19](https://github.com/Sudiptto/onCamp/pull/19):** Built privacy-preserving `GET /api/stats` endpoint and header stats chips featuring 10-minute in-memory TTL caching, test-account exclusion, 100-user privacy rounding floor, database-outage fallback, and 12 pytest tests.
-- <sub>[View Mohammed Uddin's **Pull Requests**](https://github.com/Sudiptto/onCamp/pulls?q=is:pr+author:mcodes450)</sub>
-- <sub>[View Mohammed Uddin's **Commits**](https://github.com/Sudiptto/onCamp/commits?author=mcodes450)</sub>
+- <sub>[View Mohammed Uddin's **Pull Requests**](https://github.com/Sudiptto/onCamp/pulls?q=is:pr+author:mohammed-builds256)</sub>
+- <sub>[View Mohammed Uddin's **Commits**](https://github.com/Sudiptto/onCamp/commits?author=mohammed-builds256)</sub>
 
 [View more full-stack application projects →](https://github.com/cryp-moh-graphy/fullstack-product-design)
 
