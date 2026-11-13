@@ -14,7 +14,7 @@
 
 <h3 align="center">Key Technical Contributions for onCamp (Full-Stack Application; 4-Person Team)</h3>
 
-> **All backend architecture, pipeline optimizations, and project roadmaps below were authored and shipped by Mohammed Uddin under the collaboration account [@mcodes450](https://github.com/mohammed-builds256).**
+> **All backend architecture, pipeline optimizations, and project roadmaps below were authored and shipped by Mohammed Uddin under the collaboration account [@mohammed-builds256](https://github.com/mohammed-builds256).**
 
 - **[Commit `46ebf6a`](https://github.com/Sudiptto/onCamp/commit/46ebf6a):** Designed core SQLAlchemy relational models (`College`, `Club`, `ClubActivity`) and engineered an atomic, CLI-driven ETL synchronization script (`backend/sync_clubs.py`) with strict input sanitization and defensive record validation.
 - **[PR #3](https://github.com/Sudiptto/onCamp/pull/3) & [PR #5](https://github.com/Sudiptto/onCamp/pull/5):** Normalized database schemas to persist immutable numeric `instagram_user_id` identifiers, eliminated multi-table join overhead via direct foreign-key relationships, and isolated local development database artifacts from Git.
