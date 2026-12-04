@@ -7,7 +7,7 @@
 </div>
 
 <p align="center">
-  <a href="https://github.com/Sudiptto/onCamp">
+  <a href="https://oncamp.app">
     <img src="./Check_out_onCamp-platform.png" width="100%">
   </a>
 </p>
