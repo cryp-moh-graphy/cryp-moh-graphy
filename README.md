@@ -12,6 +12,10 @@
   </a>
 </p>
 
+<hr>
+
+<h1 align="center">onCamp (75+ Registered Users)</h1>
+
 <h3 align="center">Key Technical Contributions for onCamp (Full-Stack Application; 4-Person Team)</h3>
 
 <hr>
@@ -24,11 +28,12 @@
 
 <hr>
 
+**Engineering Contributions & Implementations:**
 - **[Commit `46ebf6a`](https://github.com/Sudiptto/onCamp/commit/46ebf6a):** Designed core SQLAlchemy relational models (`College`, `Club`, `ClubActivity`) and engineered an atomic, CLI-driven ETL synchronization script (`backend/sync_clubs.py`) with strict input sanitization and defensive record validation.
 - **[PR #3](https://github.com/Sudiptto/onCamp/pull/3) & [PR #5](https://github.com/Sudiptto/onCamp/pull/5):** Normalized database schemas to persist immutable numeric `instagram_user_id` identifiers, eliminated multi-table join overhead via direct foreign-key relationships, and isolated local development database artifacts from Git.
 - **[PR #6](https://github.com/Sudiptto/onCamp/pull/6):** Built the automated due-club background scheduler (`run_due_activity_checks.py`), first-time deployment college seeding (`seed_colleges.py`), and a 30-day error backoff system (`sync_club_activity.py`) to prevent API rate-limit throttling.
 - **[Issue #7](https://github.com/Sudiptto/onCamp/issues/7):** Proposed DeepSeek club filter reliability and cost optimization.
-- **[PR #8](https://github.com/Sudiptto/onCamp/pull/8):** Engineered 22-file backend hardening update including exponential backoff API retries, atomic prompt caching, per-IP rate limiting, and 81 passing unit tests *(Closes #7)*.
+- **[PR #8](https://github.com/Sudiptto/onCamp/pull/8):** Engineered 22-file backend hardening update including exponential backoff API retries, atomic prompt caching, per-IP rate limiting, and 81 passing unit tests *([Closes #7](https://github.com/Sudiptto/onCamp/issues/7))*.
 - **[Issue #9](https://github.com/Sudiptto/onCamp/issues/9):** Formulated project execution, 5-phase timeline, and go-to-market strategy.
 - **[Issue #12](https://github.com/Sudiptto/onCamp/issues/12):** Authored 3-phase authentication, email policy, server-side authorization blueprint, and pre-deployment launch promotion & QR referral attribution plan.
 - **[PR #14](https://github.com/Sudiptto/onCamp/pull/14):** Implemented full-stack passwordless Google OAuth sign-in (`verify_oauth2_token`), `HttpOnly`/`SameSite` session cookies, constant-time CSRF validation, and server-side access boundaries (`ANON_EVENT_DAYS = 7`) across 24 files.
